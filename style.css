@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    background-color: white;
+    padding: 45px;
+    text-align: center;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    padding: 10px;
+    text-decoration: none;
+    text-align: center;
+}
+
+nav a:hover{
+    background-color: whitesmoke;
+    color: black;
+}
+
+.row #row {
+    margin-top: 10px;
+    display: flex;
+    gap: 10px;
+    list-style-type: none;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 10px;
+    margin: 20px 0px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: white;
+}
+
+#nome {
+    margin: 20px;
+}
+
+article img {
+    box-shadow: 0px 0px 10px grey;
+    padding: 5px;
+    border-radius: 30px;
+}
+
+article img {
+    width: 100%;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+.rol #rol {
+    display: flex;
+    margin-top: 10px;
+    gap: 30px;
+    list-style-type: none;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+#Red {
+    background-color: red;
+    font-weight: bold;
+}
+
+#Green {
+    background-color: green;
+    color: white;
+    font-weight: bold;
+}
+
+#Purple {
+    background-color: purple;
+    color: white;
+    font-weight: bold;
+}
+
+#Yellow {
+    background-color: yellow;
+    font-weight: bold;
+}
+
+.wel #wel {
+    display: flex;
+    margin-top: 10px;
+    gap: 30px;
+    list-style-type: none;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+footer {
+    background-color: black;
+    padding: 40px;
+    color: azure;
+    text-align: center;
+    font-size: 15px;
+}
+
+@media screen and (max-width: 400px ){
+    nav {
+        flex-direction: column;
+    }
+}
+
+main article img {
+    height: 600px;
+    width: 1300px;
+}
